@@ -1,0 +1,251 @@
+:root{
+    --primary-color : rgb(36, 151, 252);
+    --secondary-color :rgb(0, 0, 0);
+    --primary-font-color : black;
+    --secondary-font-color : rgb(255, 255, 255);
+}
+
+.night{
+    --primary-color : black;
+    --secondary-color : gray;
+} 
+
+.hot{
+    --primary-color: #ff5722;
+    --secondary-color: #b71c1c;
+    --primary-font-color: white;
+    --secondary-font-color: #ffe0b2;
+}
+
+.sunny{
+    --primary-color: #ffd54f;
+    --secondary-color: #ff8f00;
+    --primary-font-color: #5d2d00;
+    --secondary-font-color: white;
+}
+.sunny .whetherIcon{
+    filter: drop-shadow(0 0 20px gold);
+}
+
+.rainy{
+    --primary-color: #3a6073;
+    --secondary-color: #16222a;
+    --primary-font-color: white;
+    --secondary-font-color: #d9f3ff;
+}
+
+.WhetherAppContainer.rainy{
+    box-shadow: 0 0 30px rgba(0,150,255,0.3);
+}
+
+.WhetherAppContainer.storm{
+    box-shadow: 0 0 25px purple;
+}
+
+.snowy{
+    --primary-color: #dbefff;
+    --secondary-color: #8fb7d9;
+    --primary-font-color: #1b3d5c;
+    --secondary-font-color: white;
+}
+.snowy .whetherIcon{
+    filter: drop-shadow(0 0 15px white);
+}
+
+.storm{
+    --primary-color: #232526;
+    --secondary-color: #0f2027;
+    --primary-font-color: #ffd700;
+    --secondary-font-color: white;
+}
+.storm .WhetherAppContainer{
+    box-shadow: 0 0 25px purple;
+}
+
+.cloudy{
+    --primary-color: #6e7f80;
+    --secondary-color: #2c3e50;
+    --primary-font-color: white;
+    --secondary-font-color: #dcdcdc;
+}
+
+.cold{
+    --primary-color: #00c6ff;
+    --secondary-color: #0072ff;
+    --primary-font-color: white;
+    --secondary-font-color: #d6f6ff;
+}
+
+.iconInvert{
+    filter: invert(100%);
+    --secondary-font-color : rgb(255, 255, 255);
+}
+
+
+svg{
+    height: 34px;
+    width: 34px;
+    scale: 1.1;
+}
+
+button{
+    width: 60px;
+    height: 54px;
+    margin: 0;
+    padding: 0;
+    border-radius: 20px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+input{
+    height: 30px;
+    transition: all 0.2s;
+    width: 250px;
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 20px;
+    caret-color: rgb(108, 12, 2);
+    background-color: aliceblue;
+    outline: none;
+    padding-left: 15px;
+    border: none;
+}
+
+
+button:hover,input:hover{
+    box-shadow: black 3px 3px 10px;
+}
+
+input:active{
+    outline: none;
+}
+
+.mainContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerPart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.2s;
+}
+
+body{
+    background-color: black;
+}
+
+.temperature,
+.location,
+.otherDetails,
+.otherDetails span{
+    transition: color 0.5s ease;
+}
+
+.whetherIcon{
+    transition:
+        transform 0.3s ease,
+        filter 0.5s ease;
+}
+
+.WhetherAppContainer{
+    transition:
+        background 0.5s ease,
+        box-shadow 0.5s ease;
+    padding: 30px;
+    border-radius: 30px;
+    background: linear-gradient(180deg, var(--primary-color) , var(--secondary-color));
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.whetherIconContainer{
+    transition: all 0.3s;
+    margin-top: 20px;
+}
+
+.whetherIcon{
+    transition: all 0.2s;
+    height: 100%;
+}
+
+.whetherIcon:hover{
+    scale: 1.2;
+}
+
+.whetherDetailContainer{
+    flex-direction: column;
+}
+
+.whetherIconContainer,.whetherDetailContainer{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.temperature{
+    font-size: 48px;
+    margin: 0;
+    padding: 0;
+    color: var(--primary-font-color);
+    transform: scaleY(1);
+}
+
+.location{
+    font-size: 24px;
+    margin: 0;
+    padding: 0;
+    color: var(--secondary-font-color);
+    margin-top: -10px;
+}
+
+.otherDetails{
+    display: flex;
+    width: 100%;
+    justify-content:space-between;
+    align-items: center;
+    color: var(--secondary-font-color);
+}
+
+.otherDetails p{
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.otherDetails span{
+    font-size: 12px;
+    color: var(--secondary-font-color);
+}
+
+.humidityDetails, .windSpeedDetails{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.humidityContainer, .windSpeedContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.tempcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+
+}
